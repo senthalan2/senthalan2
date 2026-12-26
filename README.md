@@ -88,14 +88,14 @@ Building production-ready React Native libraries, native Android/iOS bridges, an
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=senthalan2&show_icons=true&hide_border=true&theme=github_dark&bg_color=0d111700&count_private=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=senthalan2&show_icons=true&hide_border=true&theme=default&bg_color=ffffff00&count_private=true" />
-    <img height="165" alt="Senthalan's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=senthalan2&show_icons=true&hide_border=true&theme=github_dark&bg_color=0d111700&count_private=true" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/senthalan2/senthalan2/main/assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/senthalan2/senthalan2/main/assets/stats-light.svg" />
+    <img width="414" alt="Senthalan's GitHub activity stats" src="https://raw.githubusercontent.com/senthalan2/senthalan2/main/assets/stats-dark.svg" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=senthalan2&layout=compact&hide_border=true&theme=github_dark&bg_color=0d111700" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=senthalan2&layout=compact&hide_border=true&theme=default&bg_color=ffffff00" />
-    <img height="165" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=senthalan2&layout=compact&hide_border=true&theme=github_dark&bg_color=0d111700" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/senthalan2/senthalan2/main/assets/langs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/senthalan2/senthalan2/main/assets/langs-light.svg" />
+    <img width="414" alt="Top Languages" src="https://raw.githubusercontent.com/senthalan2/senthalan2/main/assets/langs-dark.svg" />
   </picture>
 </div>
 
