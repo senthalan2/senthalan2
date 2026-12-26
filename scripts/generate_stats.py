@@ -1,11 +1,26 @@
 import json
 import os
+import re
 import sys
 import urllib.request
 
 USERNAME = "senthalan2"
-EXCLUDED_REPOS = {"MuPdf_IOS_Configuration_Files", "World_Time_App_Flutter"}
+EXCLUDED_REPOS = {"MuPdf_IOS_Configuration_Files", "World_Time_App_Flutter", "senthalan2"}
 EXCLUDED_LANGS = {"CMake", "Makefile", "Batchfile", "Ruby", "Starlark", "Shell", "HTML", "CSS"}
+
+NPM_PACKAGES = [
+    "react-native-patternlock-authentication",
+    "react-native-smart-gplaces",
+    "react-native-sticky-notification",
+    "react-native-allinone-upi",
+    "react-native-rdservice-fingerprintscanner",
+    "react-native-emoji-container",
+    "react-native-advanced-spin-wheel",
+    "react-native-pdf-annotation",
+    "react-native-pinned-mode",
+    "react-native-paysprint-onboarding",
+    "react-native-finosuvidha-account",
+]
 
 THEMES = {
     "dark": {
@@ -67,6 +82,30 @@ def fetch_graphql(token):
     )
     with urllib.request.urlopen(req, timeout=30) as resp:
         return json.loads(resp.read().decode("utf-8"))
+
+def fetch_npm_downloads():
+    bulk_url = f"https://api.npmjs.org/downloads/point/last-month/{','.join(NPM_PACKAGES)}"
+    req = urllib.request.Request(bulk_url, headers={"User-Agent": "senthalan2-profile-stats"})
+    counts = {}
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        for pkg in NPM_PACKAGES:
+            entry = data.get(pkg) or {}
+            counts[pkg] = int(entry.get("downloads") or 0)
+    except Exception as exc:
+        print(f"Bulk npm fetch failed ({exc}); falling back to per-package requests")
+        for pkg in NPM_PACKAGES:
+            url = f"https://api.npmjs.org/downloads/point/last-month/{pkg}"
+            try:
+                preq = urllib.request.Request(url, headers={"User-Agent": "senthalan2-profile-stats"})
+                with urllib.request.urlopen(preq, timeout=20) as resp:
+                    entry = json.loads(resp.read().decode("utf-8"))
+                counts[pkg] = int(entry.get("downloads") or 0)
+            except Exception as pexc:
+                print(f"Failed npm fetch for {pkg}: {pexc}")
+                return None
+    return counts
 
 def esc(s):
     return str(s).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
@@ -144,6 +183,22 @@ def build_langs_svg(top_langs, theme):
 </svg>
 '''
 
+def update_readme_npm_count(total_downloads):
+    if not os.path.exists("README.md"):
+        return
+    formatted = f"{total_downloads:,}"
+    with open("README.md", "r", encoding="utf-8") as f:
+        content = f.read()
+    updated = re.sub(
+        r"<!-- NPM_DOWNLOADS -->.*?<!-- /NPM_DOWNLOADS -->",
+        f"<!-- NPM_DOWNLOADS -->{formatted}<!-- /NPM_DOWNLOADS -->",
+        content,
+    )
+    if updated != content:
+        with open("README.md", "w", encoding="utf-8") as f:
+            f.write(updated)
+        print(f"Updated README.md npm count to {formatted}")
+
 def main():
     if len(sys.argv) > 1 and os.path.exists(sys.argv[1]):
         raw = open(sys.argv[1], "r", encoding="utf-8").read()
@@ -191,6 +246,26 @@ def main():
         with open(f"assets/langs-{theme}.svg", "w", encoding="utf-8") as f:
             f.write(build_langs_svg(top_langs, theme))
     print("Generated 4 SVGs:", stats, [(n, sz) for n, sz, _ in top_langs])
+
+    if not (len(sys.argv) > 1 and os.path.exists(sys.argv[1])):
+        counts = fetch_npm_downloads()
+        if counts is not None:
+            total = sum(counts.values())
+            with open("assets/npm-stats.json", "w", encoding="utf-8") as f:
+                json.dump(
+                    {
+                        "schemaVersion": 1,
+                        "label": "npm downloads (30d)",
+                        "message": f"{total:,}",
+                        "color": "CB3837",
+                        "total": total,
+                        "packages": counts,
+                    },
+                    f,
+                    indent=2,
+                )
+            update_readme_npm_count(total)
+            print(f"Live npm downloads (last 30d): {total:,}", counts)
 
 if __name__ == "__main__":
     main()
