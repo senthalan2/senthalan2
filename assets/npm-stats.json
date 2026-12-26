@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "label": "npm downloads (30d)",
+  "message": "2,350",
+  "color": "CB3837",
+  "total": 2350,
+  "packages": {
+    "react-native-patternlock-authentication": 182,
+    "react-native-smart-gplaces": 376,
+    "react-native-sticky-notification": 547,
+    "react-native-allinone-upi": 191,
+    "react-native-rdservice-fingerprintscanner": 487,
+    "react-native-emoji-container": 81,
+    "react-native-advanced-spin-wheel": 33,
+    "react-native-pdf-annotation": 53,
+    "react-native-pinned-mode": 28,
+    "react-native-paysprint-onboarding": 259,
+    "react-native-finosuvidha-account": 113
+  }
+}
