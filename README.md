@@ -7,7 +7,6 @@
 5+ years shipping fast, native-feeling mobile & web experiences — from enterprise fintech wallets (**100,000+ monthly transactions**) to **11 published React Native npm packages** (**<!-- NPM_DOWNLOADS -->2,350<!-- /NPM_DOWNLOADS --> monthly downloads**).
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-senthalan.vercel.app-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://senthalan.vercel.app)
-[![Resume](https://img.shields.io/badge/Resume-PDF-2563EB?style=for-the-badge&logo=readthedocs&logoColor=white)](https://senthalan.vercel.app/Senthalan_Resume.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-senthalan2-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/senthalan2)
 [![npm](https://img.shields.io/badge/npm-senthalan2-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/~senthalan2)
 [![Email](https://img.shields.io/badge/Email-senthalan2%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:senthalan2@gmail.com)
@@ -137,5 +136,5 @@ Author of **11 published npm packages** (**<!-- NPM_DOWNLOADS -->2,350<!-- /NPM_
 - **B.E. in Computer Science and Engineering** — Akshaya College of Engineering and Technology *(2017 – 2021)*
 
 <div align="center">
-  <sub>Open to full-time Software Developer roles and freelance projects — connect on <a href="https://www.linkedin.com/in/senthalan2">LinkedIn</a>, view my <a href="https://senthalan.vercel.app/Senthalan_Resume.pdf">resume</a>, or email <a href="mailto:senthalan2@gmail.com">senthalan2@gmail.com</a>.</sub>
+  <sub>Open to full-time Software Developer roles and freelance projects — connect on <a href="https://www.linkedin.com/in/senthalan2">LinkedIn</a> or email <a href="mailto:senthalan2@gmail.com">senthalan2@gmail.com</a>.</sub>
 </div>
