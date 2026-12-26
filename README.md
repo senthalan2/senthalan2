@@ -2,7 +2,7 @@
 
 # Hi, I'm Senthalan S 👋
 
-**React Native & Next.js Developer · Open-Source Maintainer · Mobile Systems**
+**Software Developer · Open-Source Maintainer**
 
 Building production-ready React Native libraries, native Android/iOS bridges, and fast TypeScript web applications from Sri Lanka.
 
