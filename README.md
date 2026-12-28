@@ -4,7 +4,7 @@
 
 **Software Developer · Open-Source Maintainer**
 
-5+ years shipping fast, native-feeling mobile & web experiences — from enterprise fintech wallets (**100,000+ monthly transactions**) to **11 published React Native npm packages** (**<!-- NPM_DOWNLOADS -->2,350<!-- /NPM_DOWNLOADS --> monthly downloads**).
+5+ years shipping fast, native-feeling mobile & web experiences — from enterprise fintech wallets (**100,000+ monthly transactions**) to **11 published React Native npm packages** (**<!-- NPM_DOWNLOADS -->2,491<!-- /NPM_DOWNLOADS --> monthly downloads**).
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-senthalan.vercel.app-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://senthalan.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-senthalan2-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/senthalan2)
@@ -38,7 +38,7 @@
 
 ### Open-Source React Native Packages
 
-Author of **11 published npm packages** (**<!-- NPM_DOWNLOADS -->2,350<!-- /NPM_DOWNLOADS --> combined monthly downloads**) across payments, biometrics, security, location search, notifications, and UI.
+Author of **11 published npm packages** (**<!-- NPM_DOWNLOADS -->2,491<!-- /NPM_DOWNLOADS --> combined monthly downloads**) across payments, biometrics, security, location search, notifications, and UI.
 
 | Package | Description | Version | Downloads |
 | :--- | :--- | :---: | :---: |
