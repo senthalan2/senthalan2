@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "label": "npm downloads (30d)",
-  "message": "2,598",
+  "message": "2,669",
   "color": "CB3837",
-  "total": 2598,
+  "total": 2669,
   "packages": {
-    "react-native-patternlock-authentication": 202,
-    "react-native-smart-gplaces": 408,
-    "react-native-sticky-notification": 598,
-    "react-native-allinone-upi": 228,
-    "react-native-rdservice-fingerprintscanner": 558,
-    "react-native-emoji-container": 85,
-    "react-native-advanced-spin-wheel": 34,
+    "react-native-patternlock-authentication": 209,
+    "react-native-smart-gplaces": 412,
+    "react-native-sticky-notification": 614,
+    "react-native-allinone-upi": 231,
+    "react-native-rdservice-fingerprintscanner": 577,
+    "react-native-emoji-container": 88,
+    "react-native-advanced-spin-wheel": 35,
     "react-native-pdf-annotation": 51,
-    "react-native-pinned-mode": 28,
-    "react-native-paysprint-onboarding": 278,
-    "react-native-finosuvidha-account": 128
+    "react-native-pinned-mode": 29,
+    "react-native-paysprint-onboarding": 291,
+    "react-native-finosuvidha-account": 132
   }
 }
