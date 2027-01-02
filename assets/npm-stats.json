@@ -5,16 +5,16 @@
   "color": "CB3837",
   "total": 2777,
   "packages": {
-    "react-native-patternlock-authentication": 218,
+    "react-native-patternlock-authentication": 213,
     "react-native-smart-gplaces": 426,
-    "react-native-sticky-notification": 638,
-    "react-native-allinone-upi": 246,
-    "react-native-rdservice-fingerprintscanner": 600,
+    "react-native-sticky-notification": 639,
+    "react-native-allinone-upi": 245,
+    "react-native-rdservice-fingerprintscanner": 596,
     "react-native-emoji-container": 89,
     "react-native-advanced-spin-wheel": 37,
-    "react-native-pdf-annotation": 58,
+    "react-native-pdf-annotation": 59,
     "react-native-pinned-mode": 31,
-    "react-native-paysprint-onboarding": 298,
-    "react-native-finosuvidha-account": 136
+    "react-native-paysprint-onboarding": 304,
+    "react-native-finosuvidha-account": 138
   }
 }
